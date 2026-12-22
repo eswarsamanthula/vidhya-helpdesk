@@ -1,0 +1,86 @@
+query_id,query,query_type,expected_ids,expected_category,expect_fallback,status,predicted_id,predicted_category,score,threshold,top3_ids,correct,top1_hit,top3_hit,category_correct,ambiguous_flag,latency_ms
+H001,How can I secure admission to the B.Tech course?,paraphrase,ADM01,Admissions,False,answered,ADM01,Admissions,0.439278,0.3,ADM01;ADM02;ACA07,True,True,True,True,True,12.182
+H002,What are the B.Tech application dates?,paraphrase,ADM02,Admissions,False,answered,ADM02,Admissions,0.558188,0.3,ADM02;ADM01;ACA08,True,True,True,True,False,10.317
+H003,Which papers do I need to bring when joining?,paraphrase,ADM03,Admissions,False,answered,ADM03,Admissions,0.439837,0.3,ADM03;ADM02;ADM10,True,True,True,True,False,10.401
+H004,What are the requirements for CSE admission?,paraphrase,ADM04,Admissions,False,answered,ADM03,Admissions,0.465969,0.3,ADM03;ADM04;ADM01,False,False,True,True,False,10.849
+H005,How do I complete the online admission form?,paraphrase,ADM05,Admissions,False,answered,ADM05,Admissions,0.683827,0.3,ADM05;ADM07;ADM02,True,True,True,True,False,9.998
+H006,Are management quota seats available?,paraphrase,ADM06,Admissions,False,answered,ADM06,Admissions,0.781621,0.3,ADM06;ADM03;ADM01,True,True,True,True,False,11.541
+H007,How much does the admission form cost?,direct,ADM07,Admissions,False,answered,ADM07,Admissions,0.581982,0.3,ADM07;ADM05;ADM01,True,True,True,True,False,11.583
+H008,Can diploma holders get direct second-year entry?,paraphrase,ADM08,Admissions,False,answered,ADM08,Admissions,0.793425,0.3,ADM08;ADM01;ADM03,True,True,True,True,False,6.892
+H009,Can students transfer from another institution?,paraphrase,ADM09,Admissions,False,answered,ADM09,Admissions,0.615573,0.3,ADM09;ADM01;ADM03,True,True,True,True,False,12.635
+H010,When will the admission merit list be published?,paraphrase,ADM10,Admissions,False,answered,ADM10,Admissions,0.560748,0.3,ADM10;EXM07;ADM02,True,True,True,True,False,14.165
+H011,Which engineering branches can I choose at OVIT?,paraphrase,ACA01,Academics,False,answered,ACA01,Academics,0.530649,0.3,ACA01;ACA05;PLC01,True,True,True,True,False,11.042
+H012,What is the required attendance percentage?,paraphrase,ACA02,Academics,False,answered,ACA02,Academics,0.792698,0.3,ACA02;EXM08;SCH03,True,True,True,True,False,11.509
+H013,How many credits must I earn for the degree?,paraphrase,ACA03,Academics,False,answered,ACA03,Academics,0.424467,0.3,ACA03;ACA09;ACA08,True,True,True,True,False,14.97
+H014,How are sessional marks calculated?,paraphrase,ACA04,Academics,False,answered,ACA04,Academics,0.717693,0.3,ACA04;EXM02;ADM03,True,True,True,True,False,16.468
+H015,Can I select my own elective subjects?,paraphrase,ACA05,Academics,False,answered,ACA05,Academics,0.612646,0.3,ACA05;ADM01;ADM03,True,True,True,True,False,12.803
+H016,How long does one semester last?,paraphrase,ACA06,Academics,False,answered,ACA06,Academics,0.485198,0.3,ACA06;EXM01;EXM06,True,True,True,True,False,15.452
+H017,Is a bridge course available for first-year students?,paraphrase,ACA07,Academics,False,answered,ACA07,Academics,0.774589,0.3,ACA07;SCH01;ADM01,True,True,True,True,False,14.285
+H018,How many semesters does the B.Tech course have?,paraphrase,ACA08,Academics,False,answered,ACA08,Academics,0.541655,0.3,ACA08;ACA07;ADM01,True,True,True,True,False,13.63
+H019,What CGPA do I need to graduate?,paraphrase,ACA09,Academics,False,answered,ACA09,Academics,0.769488,0.3,ACA09;PLC02;ADM01,True,True,True,True,False,11.666
+H020,Are student exchange programmes offered?,paraphrase,ACA10,Academics,False,answered,ACA10,Academics,0.673645,0.3,ACA10;ACA01;ACA08,True,True,True,True,False,10.771
+H021,Which recruiters visit the campus?,paraphrase,PLC01,Placements,False,answered,PLC01,Placements,0.546299,0.3,PLC01;PLC03;PLC02,True,True,True,True,False,10.348
+H022,What is the placement eligibility criteria?,paraphrase,PLC02,Placements,False,answered,PLC02,Placements,0.81229,0.3,PLC02;PLC07;EXM08,True,True,True,True,False,10.001
+H023,When does the recruitment season begin?,paraphrase,PLC03,Placements,False,answered,PLC03,Placements,0.642693,0.3,PLC03;PLC01;ADM02,True,True,True,True,False,10.314
+H024,Does the placement cell provide aptitude training?,paraphrase,PLC04,Placements,False,answered,PLC04,Placements,0.670461,0.3,PLC04;PLC10;PLC02,True,True,True,True,False,10.148
+H025,What average package do students get?,direct,PLC05,Placements,False,answered,PLC05,Placements,0.674078,0.3,PLC05;ADM01;ADM03,True,True,True,True,False,10.04
+H026,How many rounds are in the placement process?,paraphrase,PLC06,Placements,False,answered,PLC06,Placements,0.775089,0.3,PLC06;PLC02;PLC10,True,True,True,True,False,9.885
+H027,Can students with backlogs attend campus placements?,paraphrase,PLC07,Placements,False,answered,PLC07,Placements,0.791775,0.3,PLC07;PLC02;PLC10,True,True,True,True,False,10.267
+H028,Is a summer internship mandatory?,paraphrase,PLC08,Placements,False,answered,PLC08,Placements,0.62355,0.3,PLC08;PLC09;ADM01,True,True,True,True,False,11.476
+H029,Are internships paid?,paraphrase,PLC09,Placements,False,answered,PLC09,Placements,0.844844,0.3,PLC09;PLC08;ADM01,True,True,True,True,False,10.235
+H030,Who coordinates the placement cell?,paraphrase,PLC10,Placements,False,answered,PLC10,Placements,0.723643,0.3,PLC10;PLC02;PLC07,True,True,True,True,False,10.022
+H031,What scholarship schemes does the college offer?,paraphrase,SCH01,Scholarships,False,answered,SCH01,Scholarships,0.434205,0.3,SCH01;SCH10;SCH02,True,True,True,True,False,10.831
+H032,How do I submit a scholarship application?,paraphrase,SCH02,Scholarships,False,answered,SCH02,Scholarships,0.693682,0.3,SCH02;SCH07;SCH10,True,True,True,True,False,11.438
+H033,How much is the merit scholarship worth?,paraphrase,SCH03,Scholarships,False,answered,SCH03,Scholarships,0.597288,0.3,SCH03;SCH10;SCH09,True,True,True,True,False,12.794
+H034,Is there financial aid for economically weaker students?,paraphrase,SCH04,Scholarships,False,answered,SCH04,Scholarships,0.762532,0.3,SCH04;SCH01;SCH09,True,True,True,True,False,13.969
+H035,What family income limit applies for need-based aid?,paraphrase,SCH05,Scholarships,False,answered,SCH05,Scholarships,0.755953,0.3,SCH05;SCH04;ADM01,True,True,True,True,False,13.148
+H036,Does OVIT accept government scholarships?,paraphrase,SCH06,Scholarships,False,answered,SCH06,Scholarships,0.856287,0.3,SCH06;SCH01;SCH02,True,True,True,True,False,12.064
+H037,When is the scholarship application deadline?,paraphrase,SCH07,Scholarships,False,answered,SCH07,Scholarships,0.850146,0.3,SCH07;SCH02;ADM02,True,True,True,True,False,12.114
+H038,Is a sports quota scholarship available?,paraphrase,SCH08,Scholarships,False,answered,SCH08,Scholarships,0.675573,0.3,SCH08;SCH01;SCH10,True,True,True,True,False,9.573
+H039,Can I hold two scholarships at the same time?,direct,SCH09,Scholarships,False,answered,SCH09,Scholarships,0.464012,0.3,SCH09;SCH10;SCH02,True,True,True,True,False,11.494
+H040,Whom should I contact for scholarship help?,paraphrase,SCH10,Scholarships,False,answered,SCH10,Scholarships,0.830184,0.3,SCH10;SCH02;SCH09,True,True,True,True,False,13.129
+H041,When are the semester exams conducted?,paraphrase,EXM01,Examinations,False,answered,EXM01,Examinations,0.849122,0.3,EXM01;EXM04;ACA06,True,True,True,True,False,17.039
+H042,What is the minimum pass mark?,paraphrase,EXM02,Examinations,False,answered,EXM02,Examinations,0.797488,0.3,EXM02;ACA04;ACA09,True,True,True,True,False,11.014
+H043,How do I request revaluation of my answer sheet?,paraphrase,EXM03,Examinations,False,answered,EXM03,Examinations,0.686569,0.3,EXM03;ADM01;ADM03,True,True,True,True,False,12.619
+H044,When are supplementary exams held?,paraphrase,EXM04,Examinations,False,answered,EXM04,Examinations,0.856797,0.3,EXM04;EXM01;PLC03,True,True,True,True,False,10.519
+H045,How can I download the hall ticket?,paraphrase,EXM05,Examinations,False,answered,EXM05,Examinations,0.899637,0.3,EXM05;EXM09;ADM01,True,True,True,True,False,10.072
+H046,What is the end-semester exam pattern?,paraphrase,EXM06,Examinations,False,answered,EXM06,Examinations,0.720729,0.3,EXM06;EXM01;ACA06,True,True,True,True,False,10.945
+H047,When are exam results announced?,paraphrase,EXM07,Examinations,False,answered,EXM07,Examinations,0.729777,0.3,EXM07;ADM10;EXM01,True,True,True,True,False,12.981
+H048,What are the eligibility rules for writing exams?,paraphrase,EXM08,Examinations,False,answered,EXM08,Examinations,0.855285,0.3,EXM08;PLC02;ADM04,True,True,True,True,False,11.575
+H049,Can I bring a calculator to the exam hall?,paraphrase,EXM09,Examinations,False,answered,EXM09,Examinations,0.702609,0.3,EXM09;EXM05;EXM08,True,True,True,True,False,11.647
+H050,How do I get a duplicate marksheet?,paraphrase,EXM10,Examinations,False,answered,EXM10,Examinations,0.891735,0.3,EXM10;ADM01;ADM03,True,True,True,True,False,11.159
+H051,What facilities are provided in the hostel?,paraphrase,CAM01,Campus facilities,False,answered,CAM01,Campus facilities,0.665907,0.3,CAM01;CAM03;CAM07,True,True,True,True,False,12.081
+H052,What services does the library provide?,paraphrase,CAM02,Campus facilities,False,answered,CAM02,Campus facilities,0.565433,0.3,CAM02;CAM10;ADM01,True,True,True,True,False,10.719
+H053,Which sports and games can students use?,paraphrase,CAM03,Campus facilities,False,answered,CAM03,Campus facilities,0.404956,0.3,CAM03;SCH08;PLC01,True,True,True,True,False,12.02
+H054,Is campus-wide Wi-Fi available?,paraphrase,CAM04,Campus facilities,False,answered,CAM04,Campus facilities,0.548086,0.3,CAM04;CAM05;CAM01,True,True,True,True,False,12.186
+H055,What medical facilities are on campus?,paraphrase,CAM05,Campus facilities,False,answered,CAM05,Campus facilities,0.770637,0.3,CAM05;CAM04;CAM01,True,True,True,True,False,12.448
+H056,What food is served in the canteen?,paraphrase,CAM06,Campus facilities,False,answered,CAM06,Campus facilities,0.808322,0.3,CAM06;ADM01;ADM03,True,True,True,True,False,13.941
+H057,What bus routes serve the college?,paraphrase,CAM07,Campus facilities,False,answered,CAM07,Campus facilities,0.528529,0.3,CAM07;ADM01;ADM03,True,True,True,True,False,30.341
+H058,Are there labs for all departments?,paraphrase,CAM08,Campus facilities,False,answered,CAM08,Campus facilities,0.591454,0.3,CAM08;ACA01;ADM03,True,True,True,True,False,20.457
+H059,Is there a gymnasium on campus?,paraphrase,CAM09,Campus facilities,False,answered,CAM09,Campus facilities,0.601648,0.3,CAM09;CAM04;CAM05,True,True,True,True,False,20.536
+H060,What are the library opening hours?,paraphrase,CAM10,Campus facilities,False,answered,CAM10,Campus facilities,0.679878,0.3,CAM10;CAM02;ADM01,True,True,True,True,False,18.255
+H061,Tell me about hostel rooms and bus routes.,ambiguous,CAM01;CAM07,,False,answered,CAM01,Campus facilities,0.532355,0.3,CAM01;CAM07;ADM01,True,True,True,False,False,14.808
+H062,What are the scholarship and admission deadlines?,ambiguous,SCH07;ADM02,,False,answered,SCH07,Scholarships,0.753291,0.3,SCH07;ADM02;SCH09,True,True,True,False,False,24.851
+H063,Explain how campus placements and summer internships are organized.,ambiguous,PLC04;PLC08,,False,answered,PLC08,Placements,0.525331,0.3,PLC08;PLC02;PLC09,True,True,True,False,False,19.729
+H064,What are the exam dates and result publication schedule?,ambiguous,EXM01;EXM07,,False,answered,EXM07,Examinations,0.621399,0.3,EXM07;EXM01;EXM04,True,True,True,False,False,12.643
+H065,Tell me about library hours and canteen food.,ambiguous,CAM10;CAM06,,False,answered,CAM06,Campus facilities,0.665846,0.3,CAM06;CAM10;CAM02,True,True,True,False,False,19.3
+H066,What is the application fee and CSE eligibility?,ambiguous,ADM07;ADM04,,False,answered,ADM04,Admissions,0.435532,0.3,ADM04;EXM08;PLC02,True,True,True,False,False,14.707
+H067,How do I apply for admission and a scholarship?,ambiguous,ADM05;SCH02,,False,answered,SCH02,Scholarships,0.590196,0.3,SCH02;SCH07;ADM05,True,True,True,False,False,11.605
+H068,What are the rules for attendance and exams?,ambiguous,ACA02;EXM08,,False,answered,EXM08,Examinations,0.662751,0.3,EXM08;ACA02;EXM09,True,True,True,False,False,10.184
+H069,Tell me about sports and gym facilities.,ambiguous,CAM03;CAM09,,False,answered,CAM03,Campus facilities,0.6094,0.3,CAM03;CAM09;CAM07,True,True,True,False,False,11.557
+H070,What is the placement eligibility and internship requirement?,ambiguous,PLC02;PLC08,,False,answered,PLC02,Placements,0.575369,0.3,PLC02;PLC08;PLC09,True,True,True,False,False,10.281
+H071,How do I renew my passport?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,10.95
+H072,What is the weather in Chennai tomorrow?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,8.311
+H073,Who won the football league?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,9.815
+H074,How do I bake a chocolate cake?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,10.229
+H075,What is the capital of Australia?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,12.993
+H076,Can you solve my maths homework?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,12.926
+H077,What is the price of a Samsung phone?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,12.662
+H078,How do I get a driving licence?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,11.6
+H079,Tell me a funny story.,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,11.688
+H080,What is the share price of Amazon?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,12.819
+H081,Who is the president of the United States?,out_of_scope,,,True,fallback,SCH06,,0.180511,0.3,SCH06;ADM01;ADM03,True,False,False,False,False,10.953
+H082,How do I learn guitar quickly?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,10.479
+H083,What is the distance from Earth to Mars?,out_of_scope,,,True,answered,ACA04,Academics,0.414603,0.3,ACA04;EXM02;ADM03,False,False,False,False,True,11.862
+H084,Can you translate this paragraph into Spanish?,out_of_scope,,,True,fallback,ADM01,,0.0,0.3,ADM01;ADM02;ADM03,True,False,False,False,False,11.724
+H085,What is the best hotel in Paris?,out_of_scope,,,True,answered,CAM01,Campus facilities,0.60863,0.3,CAM01;ADM01;ADM03,False,False,False,False,False,13.723

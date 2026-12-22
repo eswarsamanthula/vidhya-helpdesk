@@ -1,0 +1,7 @@
+{
+  "dataset": "data\\holdout_queries.csv",
+  "sha256": "d75d290f948079791b7fc78f00f9e952d9f9c27219cf020c1d58873c79aaea54",
+  "frozen_at_utc": "2026-12-12T06:32:18+00:00",
+  "query_count": 85,
+  "note": "Frozen before final evaluation; not used for calibration or tuning."
+}

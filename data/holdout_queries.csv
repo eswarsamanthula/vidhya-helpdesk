@@ -1,0 +1,86 @@
+query_id,query,query_type,expected_ids,expected_category,expect_fallback,notes
+H001,How can I secure admission to the B.Tech course?,paraphrase,ADM01,Admissions,false,frozen fresh holdout
+H002,What are the B.Tech application dates?,paraphrase,ADM02,Admissions,false,frozen fresh holdout
+H003,Which papers do I need to bring when joining?,paraphrase,ADM03,Admissions,false,frozen fresh holdout
+H004,What are the requirements for CSE admission?,paraphrase,ADM04,Admissions,false,frozen fresh holdout
+H005,How do I complete the online admission form?,paraphrase,ADM05,Admissions,false,frozen fresh holdout
+H006,Are management quota seats available?,paraphrase,ADM06,Admissions,false,frozen fresh holdout
+H007,How much does the admission form cost?,direct,ADM07,Admissions,false,frozen fresh holdout
+H008,Can diploma holders get direct second-year entry?,paraphrase,ADM08,Admissions,false,frozen fresh holdout
+H009,Can students transfer from another institution?,paraphrase,ADM09,Admissions,false,frozen fresh holdout
+H010,When will the admission merit list be published?,paraphrase,ADM10,Admissions,false,frozen fresh holdout
+H011,Which engineering branches can I choose at OVIT?,paraphrase,ACA01,Academics,false,frozen fresh holdout
+H012,What is the required attendance percentage?,paraphrase,ACA02,Academics,false,frozen fresh holdout
+H013,How many credits must I earn for the degree?,paraphrase,ACA03,Academics,false,frozen fresh holdout
+H014,How are sessional marks calculated?,paraphrase,ACA04,Academics,false,frozen fresh holdout
+H015,Can I select my own elective subjects?,paraphrase,ACA05,Academics,false,frozen fresh holdout
+H016,How long does one semester last?,paraphrase,ACA06,Academics,false,frozen fresh holdout
+H017,Is a bridge course available for first-year students?,paraphrase,ACA07,Academics,false,frozen fresh holdout
+H018,How many semesters does the B.Tech course have?,paraphrase,ACA08,Academics,false,frozen fresh holdout
+H019,What CGPA do I need to graduate?,paraphrase,ACA09,Academics,false,frozen fresh holdout
+H020,Are student exchange programmes offered?,paraphrase,ACA10,Academics,false,frozen fresh holdout
+H021,Which recruiters visit the campus?,paraphrase,PLC01,Placements,false,frozen fresh holdout
+H022,What is the placement eligibility criteria?,paraphrase,PLC02,Placements,false,frozen fresh holdout
+H023,When does the recruitment season begin?,paraphrase,PLC03,Placements,false,frozen fresh holdout
+H024,Does the placement cell provide aptitude training?,paraphrase,PLC04,Placements,false,frozen fresh holdout
+H025,What average package do students get?,direct,PLC05,Placements,false,frozen fresh holdout
+H026,How many rounds are in the placement process?,paraphrase,PLC06,Placements,false,frozen fresh holdout
+H027,Can students with backlogs attend campus placements?,paraphrase,PLC07,Placements,false,frozen fresh holdout
+H028,Is a summer internship mandatory?,paraphrase,PLC08,Placements,false,frozen fresh holdout
+H029,Are internships paid?,paraphrase,PLC09,Placements,false,frozen fresh holdout
+H030,Who coordinates the placement cell?,paraphrase,PLC10,Placements,false,frozen fresh holdout
+H031,What scholarship schemes does the college offer?,paraphrase,SCH01,Scholarships,false,frozen fresh holdout
+H032,How do I submit a scholarship application?,paraphrase,SCH02,Scholarships,false,frozen fresh holdout
+H033,How much is the merit scholarship worth?,paraphrase,SCH03,Scholarships,false,frozen fresh holdout
+H034,Is there financial aid for economically weaker students?,paraphrase,SCH04,Scholarships,false,frozen fresh holdout
+H035,What family income limit applies for need-based aid?,paraphrase,SCH05,Scholarships,false,frozen fresh holdout
+H036,Does OVIT accept government scholarships?,paraphrase,SCH06,Scholarships,false,frozen fresh holdout
+H037,When is the scholarship application deadline?,paraphrase,SCH07,Scholarships,false,frozen fresh holdout
+H038,Is a sports quota scholarship available?,paraphrase,SCH08,Scholarships,false,frozen fresh holdout
+H039,Can I hold two scholarships at the same time?,direct,SCH09,Scholarships,false,frozen fresh holdout
+H040,Whom should I contact for scholarship help?,paraphrase,SCH10,Scholarships,false,frozen fresh holdout
+H041,When are the semester exams conducted?,paraphrase,EXM01,Examinations,false,frozen fresh holdout
+H042,What is the minimum pass mark?,paraphrase,EXM02,Examinations,false,frozen fresh holdout
+H043,How do I request revaluation of my answer sheet?,paraphrase,EXM03,Examinations,false,frozen fresh holdout
+H044,When are supplementary exams held?,paraphrase,EXM04,Examinations,false,frozen fresh holdout
+H045,How can I download the hall ticket?,paraphrase,EXM05,Examinations,false,frozen fresh holdout
+H046,What is the end-semester exam pattern?,paraphrase,EXM06,Examinations,false,frozen fresh holdout
+H047,When are exam results announced?,paraphrase,EXM07,Examinations,false,frozen fresh holdout
+H048,What are the eligibility rules for writing exams?,paraphrase,EXM08,Examinations,false,frozen fresh holdout
+H049,Can I bring a calculator to the exam hall?,paraphrase,EXM09,Examinations,false,frozen fresh holdout
+H050,How do I get a duplicate marksheet?,paraphrase,EXM10,Examinations,false,frozen fresh holdout
+H051,What facilities are provided in the hostel?,paraphrase,CAM01,Campus facilities,false,frozen fresh holdout
+H052,What services does the library provide?,paraphrase,CAM02,Campus facilities,false,frozen fresh holdout
+H053,Which sports and games can students use?,paraphrase,CAM03,Campus facilities,false,frozen fresh holdout
+H054,Is campus-wide Wi-Fi available?,paraphrase,CAM04,Campus facilities,false,frozen fresh holdout
+H055,What medical facilities are on campus?,paraphrase,CAM05,Campus facilities,false,frozen fresh holdout
+H056,What food is served in the canteen?,paraphrase,CAM06,Campus facilities,false,frozen fresh holdout
+H057,What bus routes serve the college?,paraphrase,CAM07,Campus facilities,false,frozen fresh holdout
+H058,Are there labs for all departments?,paraphrase,CAM08,Campus facilities,false,frozen fresh holdout
+H059,Is there a gymnasium on campus?,paraphrase,CAM09,Campus facilities,false,frozen fresh holdout
+H060,What are the library opening hours?,paraphrase,CAM10,Campus facilities,false,frozen fresh holdout
+H061,Tell me about hostel rooms and bus routes.,ambiguous,CAM01;CAM07,,false,frozen fresh holdout
+H062,What are the scholarship and admission deadlines?,ambiguous,SCH07;ADM02,,false,frozen fresh holdout
+H063,Explain how campus placements and summer internships are organized.,ambiguous,PLC04;PLC08,,false,frozen fresh holdout
+H064,What are the exam dates and result publication schedule?,ambiguous,EXM01;EXM07,,false,frozen fresh holdout
+H065,Tell me about library hours and canteen food.,ambiguous,CAM10;CAM06,,false,frozen fresh holdout
+H066,What is the application fee and CSE eligibility?,ambiguous,ADM07;ADM04,,false,frozen fresh holdout
+H067,How do I apply for admission and a scholarship?,ambiguous,ADM05;SCH02,,false,frozen fresh holdout
+H068,What are the rules for attendance and exams?,ambiguous,ACA02;EXM08,,false,frozen fresh holdout
+H069,Tell me about sports and gym facilities.,ambiguous,CAM03;CAM09,,false,frozen fresh holdout
+H070,What is the placement eligibility and internship requirement?,ambiguous,PLC02;PLC08,,false,frozen fresh holdout
+H071,How do I renew my passport?,out_of_scope,,,true,frozen fresh holdout
+H072,What is the weather in Chennai tomorrow?,out_of_scope,,,true,frozen fresh holdout
+H073,Who won the football league?,out_of_scope,,,true,frozen fresh holdout
+H074,How do I bake a chocolate cake?,out_of_scope,,,true,frozen fresh holdout
+H075,What is the capital of Australia?,out_of_scope,,,true,frozen fresh holdout
+H076,Can you solve my maths homework?,out_of_scope,,,true,frozen fresh holdout
+H077,What is the price of a Samsung phone?,out_of_scope,,,true,frozen fresh holdout
+H078,How do I get a driving licence?,out_of_scope,,,true,frozen fresh holdout
+H079,Tell me a funny story.,out_of_scope,,,true,frozen fresh holdout
+H080,What is the share price of Amazon?,out_of_scope,,,true,frozen fresh holdout
+H081,Who is the president of the United States?,out_of_scope,,,true,frozen fresh holdout
+H082,How do I learn guitar quickly?,out_of_scope,,,true,frozen fresh holdout
+H083,What is the distance from Earth to Mars?,out_of_scope,,,true,frozen fresh holdout
+H084,Can you translate this paragraph into Spanish?,out_of_scope,,,true,frozen fresh holdout
+H085,What is the best hotel in Paris?,out_of_scope,,,true,frozen fresh holdout

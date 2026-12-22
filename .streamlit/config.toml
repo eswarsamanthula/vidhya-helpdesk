@@ -1,0 +1,24 @@
+[theme]
+baseRadius = "0.75rem"
+
+[theme.light]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f6f5"
+textColor = "#172f28"
+primaryColor = "#126348"
+
+[theme.dark]
+backgroundColor = "#151b1a"
+secondaryBackgroundColor = "#202826"
+textColor = "#edf5f2"
+primaryColor = "#89dbb7"
+
+[server]
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

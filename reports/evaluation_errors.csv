@@ -1,0 +1,4 @@
+query_id,query,query_type,expected_ids,expected_category,expect_fallback,status,predicted_id,predicted_category,score,threshold,top3_ids,correct,top1_hit,top3_hit,category_correct,ambiguous_flag,latency_ms
+H004,What are the requirements for CSE admission?,paraphrase,ADM04,Admissions,False,answered,ADM03,Admissions,0.465969,0.3,ADM03;ADM04;ADM01,False,False,True,True,False,10.849
+H083,What is the distance from Earth to Mars?,out_of_scope,,,True,answered,ACA04,Academics,0.414603,0.3,ACA04;EXM02;ADM03,False,False,False,False,True,11.862
+H085,What is the best hotel in Paris?,out_of_scope,,,True,answered,CAM01,Campus facilities,0.60863,0.3,CAM01;ADM01;ADM03,False,False,False,False,False,13.723

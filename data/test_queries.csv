@@ -1,0 +1,61 @@
+query_id,query,query_type,expected_ids,expected_category,expect_fallback,notes
+T001,"What is the B.Tech admission procedure?",direct,ADM01,Admissions,False,Direct
+T002,"When do admissions for B.Tech start?",direct,ADM02,Admissions,False,Direct
+T003,"Which documents should I bring for admission?",direct,ADM03,Admissions,False,Direct
+T004,"I want to know the steps to get a B.Tech seat at OVIT.",paraphrase,ADM01,Admissions,False,Paraphrase
+T005,"What kind of paperwork do I need to submit when joining?",paraphrase,ADM03,Admissions,False,Paraphrase
+T006,"What is the admision process for btech?",spelling,ADM01,Admissions,False,Spelling error
+T007,"When do btech admissons open?",spelling,ADM02,Admissions,False,Spelling error
+T008,"Which branches does OVIT offer?",direct,ACA01,Academics,False,Direct
+T009,"What attendance is needed each semester?",direct,ACA02,Academics,False,Direct
+T010,"How are internal assessment marks calculated?",direct,ACA04,Academics,False,Direct
+T011,"Tell me about the different undergraduate engineering programmes.",paraphrase,ACA01,Academics,False,Paraphrase
+T012,"How much attendance do I need to sit for exams?",paraphrase,ACA02,Academics,False,Paraphrase
+T013,"Which btech brnaches are offered?",spelling,ACA01,Academics,False,Spelling error
+T014,"What is the atendence requirement?",spelling,ACA02,Academics,False,Spelling error
+T015,"Which companies visit for campus recruitment?",direct,PLC01,Placements,False,Direct
+T016,"What CGPA is needed for placements?",direct,PLC02,Placements,False,Direct
+T017,"Does the college arrange placement training?",direct,PLC04,Placements,False,Direct
+T018,"Name some firms that hire final-year students.",paraphrase,PLC01,Placements,False,Paraphrase
+T019,"What training does the placement cell give?",paraphrase,PLC04,Placements,False,Paraphrase
+T020,"Which compnies recruit students?",spelling,PLC01,Placements,False,Spelling error
+T021,"What is the placement eligibilty?",spelling,PLC02,Placements,False,Spelling error
+T022,"What scholarship schemes does OVIT provide?",direct,SCH01,Scholarships,False,Direct
+T023,"How can I apply for a scholarship?",direct,SCH02,Scholarships,False,Direct
+T024,"What is the income limit for the need-based scholarship?",direct,SCH05,Scholarships,False,Direct
+T025,"What financial help can students get?",paraphrase,SCH01,Scholarships,False,Paraphrase
+T026,"What is the process to request a fee waiver scholarship?",paraphrase,SCH02,Scholarships,False,Paraphrase
+T027,"What scholarsips are available?",spelling,SCH01,Scholarships,False,Spelling error
+T028,"How do I aply for a scholarship?",spelling,SCH02,Scholarships,False,Spelling error
+T029,"When are semester exams held?",direct,EXM01,Examinations,False,Direct
+T030,"What is the passing mark for a theory subject?",direct,EXM02,Examinations,False,Direct
+T031,"How do I apply for revaluation?",direct,EXM03,Examinations,False,Direct
+T032,"When do end-semester tests take place?",paraphrase,EXM01,Examinations,False,Paraphrase
+T033,"What score do I need to clear a subject?",paraphrase,EXM02,Examinations,False,Paraphrase
+T034,"When are semester examnations conducted?",spelling,EXM01,Examinations,False,Spelling error
+T035,"How do I apply for revaluaton?",spelling,EXM03,Examinations,False,Spelling error
+T036,"What hostel facilities are provided?",direct,CAM01,Campus facilities,False,Direct
+T037,"Does the college have a library?",direct,CAM02,Campus facilities,False,Direct
+T038,"What sports facilities are available?",direct,CAM03,Campus facilities,False,Direct
+T039,"Tell me about accommodation options.",paraphrase,CAM01,Campus facilities,False,Paraphrase
+T040,"What eating options exist on campus?",paraphrase,CAM06,Campus facilities,False,Paraphrase
+T041,"What hostel facilites are available?",spelling,CAM01,Campus facilities,False,Spelling error
+T042,"What are the library timngs?",spelling,CAM10,Campus facilities,False,Spelling error
+T043,"What are the timings for the library and canteen?",ambiguous,CAM10;CAM06,,False,Two valid topics
+T044,"Tell me about scholarships and fees.",ambiguous,SCH01;ADM07,,False,Two valid topics
+T045,"What facilities are available for sports and gym?",ambiguous,CAM03;CAM09,,False,Two valid topics
+T046,"How do I apply for admission or scholarship?",ambiguous,ADM05;SCH02,,False,Two valid topics
+T047,"What is required for placement eligibility and internship?",ambiguous,PLC02;PLC08,,False,Two valid topics
+T048,"What is the schedule for exams and results?",ambiguous,EXM01;EXM07,,False,Two valid topics
+T049,"What are the options for hostel stay and college bus?",ambiguous,CAM01;CAM07,,False,Two valid topics
+T050,"What is the admission fee and eligibility?",ambiguous,ADM07;ADM04,,False,Two valid topics
+T051,"Can you book a flight ticket for me?",out_of_scope,,,True,Not college related
+T052,"What is the weather in Mumbai today?",out_of_scope,,,True,Not college related
+T053,"Who won the cricket world cup?",out_of_scope,,,True,Not college related
+T054,"How do I cook pasta?",out_of_scope,,,True,Not college related
+T055,"What is the capital of France?",out_of_scope,,,True,Not college related
+T056,"Can you write my Python assignment?",out_of_scope,,,True,Not college related
+T057,"What is the price of a new iPhone?",out_of_scope,,,True,Not college related
+T058,"How do I apply for a passport?",out_of_scope,,,True,Not college related
+T059,"Tell me a joke.",out_of_scope,,,True,Not college related
+T060,"What is the stock price of Infosys today?",out_of_scope,,,True,Not college related

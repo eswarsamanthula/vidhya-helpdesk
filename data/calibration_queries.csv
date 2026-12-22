@@ -1,0 +1,81 @@
+query_id,query,query_type,expected_ids,expected_category,expect_fallback,notes
+CAL001,How do I get a seat in the B.Tech programme?,paraphrase,ADM01,Admissions,False,Paraphrase of ADM01
+CAL002,What is the last date for B.Tech applications?,paraphrase,ADM02,Admissions,False,Paraphrase of ADM02
+CAL003,Which certificates must I submit at admission?,paraphrase,ADM03,Admissions,False,Paraphrase of ADM03
+CAL004,What is the application form fee?,direct,ADM07,Admissions,False,Direct variant of ADM07
+CAL005,What is the addmission procedure for btech?,spelling,ADM01,Admissions,False,Spelling errors
+CAL006,List all undergraduate engineering branches offered by the college.,paraphrase,ACA01,Academics,False,Paraphrase of ACA01
+CAL007,What is the compulsory attendance percentage?,paraphrase,ACA02,Academics,False,Paraphrase of ACA02
+CAL008,How many credits are needed for the degree?,paraphrase,ACA03,Academics,False,Paraphrase of ACA03
+CAL009,How is internal assessment marked?,direct,ACA04,Academics,False,Direct variant of ACA04
+CAL010,What is the atendance rule?,spelling,ACA02,Academics,False,Spelling error
+CAL011,Which firms come for campus recruitment?,paraphrase,PLC01,Placements,False,Paraphrase of PLC01
+CAL012,What CGPA is required to sit for placements?,paraphrase,PLC02,Placements,False,Paraphrase of PLC02
+CAL013,When does the recruitment season start?,paraphrase,PLC03,Placements,False,Paraphrase of PLC03
+CAL014,Does the placement cell give training?,direct,PLC04,Placements,False,Direct variant of PLC04
+CAL015,Which companys hire students?,spelling,PLC01,Placements,False,Spelling error
+CAL016,What scholarship options exist?,paraphrase,SCH01,Scholarships,False,Paraphrase of SCH01
+CAL017,How do I apply for financial aid?,paraphrase,SCH02,Scholarships,False,Paraphrase of SCH02
+CAL018,How much is the merit scholarship?,paraphrase,SCH03,Scholarships,False,Paraphrase of SCH03
+CAL019,What family income qualifies for need-based aid?,direct,SCH05,Scholarships,False,Direct variant of SCH05
+CAL020,How do I aply for a scholarshp?,spelling,SCH02,Scholarships,False,Spelling errors
+CAL021,When are semester exams scheduled?,paraphrase,EXM01,Examinations,False,Paraphrase of EXM01
+CAL022,What is the passing score?,paraphrase,EXM02,Examinations,False,Paraphrase of EXM02
+CAL023,How do I request revaluation of my answer script?,paraphrase,EXM03,Examinations,False,Paraphrase of EXM03
+CAL024,When do supplementary exams happen?,direct,EXM04,Examinations,False,Direct variant of EXM04
+CAL025,When are semester examnations held?,spelling,EXM01,Examinations,False,Spelling error
+CAL026,What facilities are in the hostel?,paraphrase,CAM01,Campus facilities,False,Paraphrase of CAM01
+CAL027,What does the library offer?,paraphrase,CAM02,Campus facilities,False,Paraphrase of CAM02
+CAL028,Which sports can students play?,paraphrase,CAM03,Campus facilities,False,Paraphrase of CAM03
+CAL029,Is there Wi-Fi on campus?,direct,CAM04,Campus facilities,False,Direct variant of CAM04
+CAL030,What hostel facilties are there?,spelling,CAM01,Campus facilities,False,Spelling error
+CAL031,Tell me about library and canteen timings.,ambiguous,CAM10;CAM06,,False,Two valid topics
+CAL032,What are the admission and scholarship deadlines?,ambiguous,ADM02;SCH07,,False,Two valid topics
+CAL033,Give details about hostel and transport.,ambiguous,CAM01;CAM07,,False,Two valid topics
+CAL034,How do placements and internships work?,ambiguous,PLC04;PLC08,,False,Two valid topics
+CAL035,When are exams and results announced?,ambiguous,EXM01;EXM07,,False,Two valid topics
+CAL036,What is the recipe for biryani?,out_of_scope,,,True,Not college related
+CAL037,Who is the prime minister of India?,out_of_scope,,,True,Not college related
+CAL038,Can you translate this sentence to French?,out_of_scope,,,True,Not college related
+CAL039,What is the score of the football match?,out_of_scope,,,True,Not college related
+CAL040,How do I fix a flat tyre?,out_of_scope,,,True,Not college related
+CAL041,What are the best tourist places in Goa?,out_of_scope,,,True,Not college related
+CAL042,Can you help me debug my JavaScript code?,out_of_scope,,,True,Not college related
+CAL043,What is the interest rate for a home loan?,out_of_scope,,,True,Not college related
+CAL044,Who wrote the novel Pride and Prejudice?,out_of_scope,,,True,Not college related
+CAL045,How can I lose weight quickly?,out_of_scope,,,True,Not college related
+CAL046,What qualifications are needed for the CSE branch?,paraphrase,ADM04,Admissions,false,expanded calibration
+CAL047,Are there seats under management quota?,paraphrase,ADM06,Admissions,false,expanded calibration
+CAL048,Can a diploma student enter the second year?,paraphrase,ADM08,Admissions,false,expanded calibration
+CAL049,Can I move to OVIT from another college?,paraphrase,ADM09,Admissions,false,expanded calibration
+CAL050,When will the merit list come out?,paraphrase,ADM10,Admissions,false,expanded calibration
+CAL051,Do we get to pick elective subjects?,paraphrase,ACA05,Academics,false,expanded calibration
+CAL052,How many months is one semester?,paraphrase,ACA06,Academics,false,expanded calibration
+CAL053,Is there a remedial class for first years?,paraphrase,ACA07,Academics,false,expanded calibration
+CAL054,What is the minimum CGPA to get the degree?,paraphrase,ACA09,Academics,false,expanded calibration
+CAL055,Are semester exchange programmes offered?,paraphrase,ACA10,Academics,false,expanded calibration
+CAL056,What is the average salary package?,direct,PLC05,Placements,false,expanded calibration
+CAL057,How many interview rounds are in a campus drive?,paraphrase,PLC06,Placements,false,expanded calibration
+CAL058,Can I attend placements if I have arrears?,paraphrase,PLC07,Placements,false,expanded calibration
+CAL059,Do I have to do a summer internship?,paraphrase,PLC08,Placements,false,expanded calibration
+CAL060,Will I be paid during an internship?,paraphrase,PLC09,Placements,false,expanded calibration
+CAL061,Who is in charge of the placement cell?,paraphrase,PLC10,Placements,false,expanded calibration
+CAL062,Is there a fee concession for poor students?,paraphrase,SCH04,Scholarships,false,expanded calibration
+CAL063,Do you accept state government scholarships?,paraphrase,SCH06,Scholarships,false,expanded calibration
+CAL064,Whom do I contact about a scholarship issue?,paraphrase,SCH10,Scholarships,false,expanded calibration
+CAL065,Where can I download the admit card?,paraphrase,EXM05,Examinations,false,expanded calibration
+CAL066,What is the question paper format?,paraphrase,EXM06,Examinations,false,expanded calibration
+CAL067,What attendance is needed to write the exam?,paraphrase,EXM08,Examinations,false,expanded calibration
+CAL068,Are calculators permitted in the exam hall?,paraphrase,EXM09,Examinations,false,expanded calibration
+CAL069,How do I get a new marksheet if I lost mine?,paraphrase,EXM10,Examinations,false,expanded calibration
+CAL070,Is there a doctor available on campus?,paraphrase,CAM05,Campus facilities,false,expanded calibration
+CAL071,What food does the canteen serve?,paraphrase,CAM06,Campus facilities,false,expanded calibration
+CAL072,Do all departments have labs?,paraphrase,CAM08,Campus facilities,false,expanded calibration
+CAL073,Is there a fitness centre?,paraphrase,CAM09,Campus facilities,false,expanded calibration
+CAL074,What time does the library open?,paraphrase,CAM10,Campus facilities,false,expanded calibration
+CAL075,What is the eligibilty for the B.Tech CSE programme?,spelling,ADM04,Admissions,false,expanded calibration
+CAL076,How do I renew my driving licence?,out_of_scope,,,true,expanded calibration
+CAL077,What is the weather in Delhi today?,out_of_scope,,,true,expanded calibration
+CAL078,Who won the Oscar for best actor?,out_of_scope,,,true,expanded calibration
+CAL079,How do I cook pasta?,out_of_scope,,,true,expanded calibration
+CAL080,What is the stock price of Tesla?,out_of_scope,,,true,expanded calibration

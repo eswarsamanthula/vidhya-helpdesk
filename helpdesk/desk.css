@@ -1,0 +1,95 @@
+.stApp{--leaf:color-mix(in srgb,currentColor 52%,#148063);--wash:color-mix(in srgb,currentColor 5%,transparent);--line:color-mix(in srgb,currentColor 13%,transparent)}
+.stMainBlockContainer,.stBottomBlockContainer{max-width:856px;padding-inline:32px}
+.stMainBlockContainer{padding-top:3.7rem}
+[data-testid=stSidebar] {border-right:1px solid var(--line)}
+[data-testid=stSidebarUserContent]{padding:0 20px 32px}
+[data-testid=stSidebar] [data-testid=stVerticalBlock],.st-key-suggestions [data-testid=stVerticalBlock]{gap:4px}
+[data-testid=stSidebar] h1{font-size:14px;font-weight:400;padding:0 0 20px;opacity:.78}
+.brand{font:26px Georgia,serif;letter-spacing:-.8px}
+.brand b{color:var(--leaf)}
+[data-testid=stSidebar] button:not([data-testid*=Header]),.st-key-suggestions button{justify-content:flex-start;transition:background-color .16s,color .16s}
+[data-testid=stSidebar] [data-testid=stButton] button{padding:6px 12px;min-height:36px;border-radius:10px}
+[data-testid=stSidebar] [data-testid=stButton] button p{font-size:15px;text-align:left;overflow-wrap:anywhere}
+[data-testid=stSidebar] [data-testid=stButton] button[kind=primary]{margin-bottom:12px;height:42px}
+[data-testid=stSidebar] button[kind=secondary]{background:color-mix(in srgb,var(--leaf) 10%,transparent);color:var(--leaf);border-color:transparent}
+[data-testid=stSidebar] [data-testid=stCaptionContainer]{margin:16px 12px 4px}
+[data-testid=stSidebar] [data-testid=stExpander]{margin-top:16px}
+[data-testid=stSidebar] button[kind=tertiary]:hover,.st-key-suggestions button:hover{background:var(--wash)}
+.st-key-page [data-baseweb=tab-list],.st-key-page [data-baseweb=tab-border]{display:none}
+.campus{width:min(340px,78%);margin:clamp(0px,1vh,16px) auto 0;color:var(--leaf)}
+.st-key-skyline img{display:block;width:100%;animation:draw .72s ease-out}
+@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.greeting{text-align:center;font:clamp(34px,4vw,50px)/1.12 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}
+.intro{text-align:center;margin:12px 0 14px;opacity:.75;font-size:17px}
+[data-testid=stChatInput]{border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:20px;box-shadow:0 6px 22px #10281d0d;overflow:hidden}
+[data-testid=stChatInput]:focus-within{border-color:var(--leaf)}
+[data-testid=stChatInput] [data-baseweb=textarea], [data-testid=stChatInput] textarea{background:transparent;font-size:17px}
+[data-testid=stChatInput] button{border-radius:50%;opacity:1}
+.st-key-suggestions{margin-top:12px}
+.st-key-suggestions [data-testid=stButton] button{border-top:1px solid var(--line);border-radius:0;padding:12px 8px;min-height:48px;text-align:left}
+.st-key-suggestions [data-testid=stButton] button p{text-align:left}
+.st-key-suggestions [data-testid=stButton] strong{display:inline-block;width:144px;color:var(--leaf);font-size:14px;font-weight:600}
+[data-testid=stChatMessage]{border:1px solid var(--line);padding:20px;border-radius:16px;animation:enter .2s ease-out}
+[data-testid=stChatMessage]:has([data-testid=stChatMessageAvatarUser]),[data-testid=stChatMessage]:has([aria-label="Chat message from user"]){margin-left:auto;width:fit-content;max-width:88%}
+[data-testid=stChatMessage] pre{font-family:inherit;white-space:pre-wrap}
+.chip{font-size:14px;color:var(--leaf);font-weight:600}
+.score{font-weight:400;color:inherit;font-variant-numeric:tabular-nums;margin-left:16px}
+.st-key-numbers [data-testid=stHorizontalBlock]{display:grid;grid-template-columns:repeat(4,1fr);padding:16px 0;border-block:1px solid var(--line)}
+@keyframes enter{from{opacity:.5;transform:translateY(4px)}}
+@media(max-width:760px){
+.stMainBlockContainer,.stBottomBlockContainer{padding-inline:16px}
+.campus{margin-top:0}
+.intro{font-size:15px}
+.st-key-suggestions [data-testid=stButton] strong{display:block;width:auto}
+.st-key-suggestions [data-testid=stButton] button{padding:8px 0}
+.st-key-numbers [data-testid=stHorizontalBlock]{grid-template-columns:repeat(2,1fr)}
+[data-testid=stChatMessage]{padding:12px}
+[data-testid=stChatMessage] [data-testid=stHorizontalBlock]{gap:4px}
+.score{display:block;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.st-key-skyline img,[data-testid=stChatMessage]{animation:none}button{transition:none!important}}
+ 
+[data-testid=stSidebar] [data-testid=stButton] button>div,.st-key-suggestions button>div{width:100%;justify-content:flex-start}
+.st-key-suggestions button>div>div{text-align:left}
+.st-key-suggestions [data-testid=stButton] button{padding-block:6px}
+.st-key-suggestions [data-testid=stVerticalBlock],.st-key-suggestions{gap:0!important}
+[data-testid=stSidebar] [data-testid=stVerticalBlock]{gap:4px!important}
+[data-testid=stChatInput] button{background:#126348;color:white}
+[data-testid=stChatInput] textarea{color:inherit}
+[data-testid=stChatInput] textarea::placeholder{color:inherit;opacity:.7}
+.st-key-suggestions [data-testid=stButton] button p{font-size:15px}
+[data-testid=stSidebarCollapseButton]{opacity:1!important}
+.stApp [data-testid=stBottomBlockContainer]{max-width:856px;padding-inline:32px;margin:auto}
+@media(min-width:761px){.st-key-page [role=tablist]{display:none}}
+@media(max-width:760px){.stApp [data-testid=stBottomBlockContainer]{padding-inline:16px}.st-key-suggestions [data-testid=stButton] button p{line-height:1.4}.st-key-suggestions [data-testid=stButton] button{padding-block:10px}}
+
+.st-key-skyline img{max-width:100%;margin:auto}
+[data-testid=stSidebar] [data-testid=stSidebarHeader] button{opacity:1}
+@media(max-width:760px){
+.st-key-skyline img{max-height:80px;object-fit:contain}
+.st-key-suggestions [data-testid=stButton] button strong{margin-bottom:4px}
+.st-key-suggestions [data-testid=stSelectbox]{max-width:145px}
+}
+ 
+button[aria-label="Collapse sidebar"],[data-testid=stSidebarCollapseButton]{visibility:visible!important;opacity:1!important}
+.st-key-transcript{height:clamp(360px,calc(100dvh - 300px),900px)!important;scroll-padding-bottom:16px}
+.st-key-transcript [data-testid=stChatMessage]:has([data-testid=stText]):not(:has(.copy-answer)){max-width:88%;width:fit-content;margin-left:auto}
+[data-testid=stSidebar] [data-testid=stButton] button[kind=primary]>div{justify-content:flex-start}
+.st-key-suggestions [data-testid=stButton] button strong{padding-right:4px}
+@media(max-width:760px){
+.st-key-transcript [data-testid=stChatMessage] [data-testid=stHorizontalBlock]{flex-wrap:nowrap}
+.st-key-transcript [data-testid=stChatMessage] [data-testid=stColumn]:first-child{min-width:0;width:auto;flex:1}
+.st-key-transcript [data-testid=stChatMessage] [data-testid=stColumn]:last-child{min-width:56px;width:56px;flex:0 0 56px}
+.st-key-transcript [data-testid=stChatMessage] [data-testid=stExpander] details>div{padding:8px}
+.st-key-transcript{height:clamp(310px,calc(100dvh - 258px),700px)!important}
+}
+ 
+@media(max-width:760px){
+.st-key-conversation_title{display:none}
+.st-key-transcript [data-testid=stVerticalBlock]{gap:10px}
+.st-key-transcript [data-testid=stChatMessage] [data-testid=stMarkdownContainer] p{font-size:15px}
+}
+.copy-answer{font:inherit;font-size:14px;color:inherit;background:transparent;padding:6px 8px;border:1px solid currentColor;border-radius:8px;cursor:pointer}
+.copy-answer:hover{background:var(--wash)}
+.st-key-transcript [data-testid=stChatMessage]:has([data-testid=stChatMessageAvatarAssistant]){margin-left:0;max-width:100%;width:100%}
+@media(max-width:760px){.st-key-transcript [data-testid=stChatMessage] [data-testid=stHorizontalBlock]:not(:has([data-testid=stColumn])){flex-wrap:wrap}}

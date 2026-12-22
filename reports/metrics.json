@@ -1,0 +1,108 @@
+{
+  "total_queries": 85,
+  "supported_queries": 70,
+  "unsupported_queries": 15,
+  "ambiguous_queries": 10,
+  "overall_accuracy": 0.9647,
+  "top1_supported_accuracy": 0.9857,
+  "top3_supported_accuracy": 1.0,
+  "category_accuracy": 1.0,
+  "category_accuracy_denominator": 60,
+  "supported_answer_rate": 1.0,
+  "supported_correct_answer_rate": 0.9857,
+  "unsupported_detection_rate": 0.8667,
+  "false_acceptance_rate": 0.1333,
+  "incorrect_rejection_rate": 0.0,
+  "average_response_time_ms": 16.4,
+  "median_response_time_ms": 16.09,
+  "p95_response_time_ms": 19.55,
+  "threshold": 0.3,
+  "config_name": "hybrid_gated",
+  "spell_correct": true,
+  "decision_counts": {
+    "supported_answered": 70,
+    "supported_rejected": 0,
+    "unsupported_rejected": 13,
+    "unsupported_accepted": 2
+  },
+  "per_query_type": {
+    "ambiguous": {
+      "count": 10,
+      "accuracy": 1.0
+    },
+    "direct": {
+      "count": 3,
+      "accuracy": 1.0
+    },
+    "out_of_scope": {
+      "count": 15,
+      "accuracy": 0.8667
+    },
+    "paraphrase": {
+      "count": 57,
+      "accuracy": 0.9825
+    }
+  },
+  "per_category": {
+    "Academics": {
+      "count": 10,
+      "top1_accuracy": 1.0,
+      "answered_accuracy": 1.0
+    },
+    "Admissions": {
+      "count": 10,
+      "top1_accuracy": 0.9,
+      "answered_accuracy": 0.9
+    },
+    "Campus facilities": {
+      "count": 10,
+      "top1_accuracy": 1.0,
+      "answered_accuracy": 1.0
+    },
+    "Examinations": {
+      "count": 10,
+      "top1_accuracy": 1.0,
+      "answered_accuracy": 1.0
+    },
+    "Placements": {
+      "count": 10,
+      "top1_accuracy": 1.0,
+      "answered_accuracy": 1.0
+    },
+    "Scholarships": {
+      "count": 10,
+      "top1_accuracy": 1.0,
+      "answered_accuracy": 1.0
+    }
+  },
+  "evaluated_at_utc": "2026-12-12T08:15:02+00:00",
+  "test_dataset": "data\\holdout_queries.csv",
+  "test_dataset_sha256": "d75d290f948079791b7fc78f00f9e952d9f9c27219cf020c1d58873c79aaea54",
+  "holdout_freeze": {
+    "dataset": "data\\holdout_queries.csv",
+    "sha256": "d75d290f948079791b7fc78f00f9e952d9f9c27219cf020c1d58873c79aaea54",
+    "frozen_at_utc": "2026-12-12T06:32:18+00:00",
+    "query_count": 85,
+    "note": "Frozen before final evaluation; not used for calibration or tuning."
+  },
+  "knowledge_base": "data\\knowledge_base.csv",
+  "selected_settings": {
+    "config_name": "hybrid_gated",
+    "threshold": 0.3,
+    "spell_correct": true,
+    "word_weight": 0.2,
+    "word_floor": 0.08,
+    "min_gate_hits": 1
+  },
+  "metric_definitions": {
+    "overall_accuracy": "Correct decisions / all queries (supported: answered with top-1 id in expected set; out-of-scope: rejected).",
+    "top1_supported_accuracy": "Queries with top-1 id in expected ids / all supported queries, independent of threshold.",
+    "top3_supported_accuracy": "Queries with any expected id in top-3 / all supported queries, independent of threshold.",
+    "category_accuracy": "Returned category equals expected category / supported queries that were answered and have an expected category.",
+    "unsupported_detection_rate": "Out-of-scope queries rejected / all out-of-scope queries.",
+    "false_acceptance_rate": "Out-of-scope queries answered / all out-of-scope queries.",
+    "incorrect_rejection_rate": "Supported queries rejected / all supported queries.",
+    "average_response_time_ms": "Mean retrieval latency over all queries, measured in-process."
+  },
+  "latency_note": "Latency is machine-dependent; values are from the official holdout evaluation. QA re-runs vary by a few ms."
+}

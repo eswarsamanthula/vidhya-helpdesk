@@ -1,0 +1,93 @@
+{
+  "config_name": "hybrid_gated",
+  "threshold": 0.3,
+  "spell_correct": true,
+  "word_weight": 0.2,
+  "word_floor": 0.08,
+  "min_gate_hits": 1,
+  "selection_method": "Maximise balanced score = mean(supported_correct_answer_rate, unsupported_detection_rate), tie-break by overall accuracy, top-1 accuracy, lower false acceptance, then lower threshold.",
+  "calibration_dataset": "data\\calibration_queries.csv",
+  "calibration_query_count": 80,
+  "calibration_metrics": {
+    "total_queries": 80,
+    "supported_queries": 65,
+    "unsupported_queries": 15,
+    "ambiguous_queries": 5,
+    "overall_accuracy": 0.975,
+    "top1_supported_accuracy": 0.9692,
+    "top3_supported_accuracy": 1.0,
+    "category_accuracy": 0.9833,
+    "category_accuracy_denominator": 60,
+    "supported_answer_rate": 1.0,
+    "supported_correct_answer_rate": 0.9692,
+    "unsupported_detection_rate": 1.0,
+    "false_acceptance_rate": 0.0,
+    "incorrect_rejection_rate": 0.0,
+    "average_response_time_ms": 9.404,
+    "median_response_time_ms": 8.944,
+    "p95_response_time_ms": 13.122,
+    "threshold": 0.3,
+    "config_name": "hybrid_gated",
+    "spell_correct": true,
+    "decision_counts": {
+      "supported_answered": 65,
+      "supported_rejected": 0,
+      "unsupported_rejected": 15,
+      "unsupported_accepted": 0
+    },
+    "per_query_type": {
+      "ambiguous": {
+        "count": 5,
+        "accuracy": 0.8
+      },
+      "direct": {
+        "count": 7,
+        "accuracy": 1.0
+      },
+      "out_of_scope": {
+        "count": 15,
+        "accuracy": 1.0
+      },
+      "paraphrase": {
+        "count": 46,
+        "accuracy": 0.9783
+      },
+      "spelling": {
+        "count": 7,
+        "accuracy": 1.0
+      }
+    },
+    "per_category": {
+      "Academics": {
+        "count": 10,
+        "top1_accuracy": 1.0,
+        "answered_accuracy": 1.0
+      },
+      "Admissions": {
+        "count": 11,
+        "top1_accuracy": 1.0,
+        "answered_accuracy": 1.0
+      },
+      "Campus facilities": {
+        "count": 10,
+        "top1_accuracy": 1.0,
+        "answered_accuracy": 1.0
+      },
+      "Examinations": {
+        "count": 10,
+        "top1_accuracy": 0.9,
+        "answered_accuracy": 0.9
+      },
+      "Placements": {
+        "count": 11,
+        "top1_accuracy": 1.0,
+        "answered_accuracy": 1.0
+      },
+      "Scholarships": {
+        "count": 8,
+        "top1_accuracy": 1.0,
+        "answered_accuracy": 1.0
+      }
+    }
+  }
+}
