@@ -1,8 +1,7 @@
 # OVIT College Helpdesk
 
 [![Tests](https://github.com/eswarsamanthula/vidhya-helpdesk/actions/workflows/tests.yml/badge.svg)](https://github.com/eswarsamanthula/vidhya-helpdesk/actions/workflows/tests.yml)
-![Python 3.13](https://img.shields.io/badge/Python-3.13-306998)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.68-9c3030)
+![Python 3.13 and Streamlit 1.68](docs/images/versions.svg)
 
 A local student helpdesk built for the VIDHYA internship. Ask a question in everyday English, inspect the handbook entry behind the answer, or turn a student goal into a checklist.
 

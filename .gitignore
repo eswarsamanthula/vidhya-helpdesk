@@ -64,3 +64,4 @@ data/legacy_test_queries.csv
 /scripts/make_diagrams.py
 /scripts/capture_screenshots.py
 /requirements-dev.txt
+!/docs/images/versions.svg
