@@ -32,6 +32,23 @@ def topic(question):
     return " ".join(tokens[:3]) or "Other"
 
 
+class SessionEvents:
+    """Per-visitor counts for hosted use. Do not retain the original query."""
+
+    def __init__(self):
+        self.gaps = Counter()
+        self.votes = Counter()
+
+    def gap(self, question):
+        self.gaps[topic(clean_question(question))] += 1
+
+    def vote(self, helpful):
+        self.votes[bool(helpful)] += 1
+
+    def counts(self):
+        return self.gaps.copy(), self.votes.copy()
+
+
 class Events:
     def __init__(self, path=DEFAULT_LOG):
         self.path = Path(path)

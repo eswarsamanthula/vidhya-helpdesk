@@ -113,9 +113,9 @@ def reasoning(part):
         )
 
 
-def analytics(events):
-    st.subheader("Local activity")
-    st.caption("Usage on this device only. These counts are separate from the frozen benchmark.")
+def analytics(events, label="Local activity"):
+    st.subheader(label)
+    st.caption("These counts are separate from the frozen benchmark.")
     try:
         gaps, votes = events.counts()
     except OSError:

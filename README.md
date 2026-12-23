@@ -119,8 +119,8 @@ To reproduce the benchmark in a disposable checkout, run `python scripts/evaluat
 
 ## Privacy and limitations
 
-- Feedback votes and filtered unsupported questions are written to `.local/assistant.jsonl`. Set the optional `OVIT_EVENT_FILE` environment variable before launch to choose a different writable path. No environment file is required.
-- Filtering can miss personal details. Avoid entering sensitive data. Sessions using the same event file contribute to shared analytics.
+- Direct Streamlit launches keep feedback and missing-topic counts in session memory. The Windows launcher uses `.local/assistant.jsonl` for local analytics. Set `OVIT_EVENT_FILE` only for trusted local use. Leave it unset on shared servers.
+- Filtering can miss personal details. Avoid entering sensitive data. File logging stores filtered unsupported questions and votes across sessions.
 - Retrieval depends on the handbook vocabulary. In the holdout, a CSE admissions paraphrase ranked the wrong entry first, and two unrelated questions passed the relevance checks. Review the source before relying on a result.
 - The dataset is small and fictional. The assistant cannot verify a live admission decision or a real college policy.
 

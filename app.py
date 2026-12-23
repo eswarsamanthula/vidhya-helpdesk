@@ -23,7 +23,7 @@ from helpdesk.retriever import HelpdeskRetriever
 from helpdesk.interface import campus, dashboard
 from helpdesk.conversation import Assistant
 from helpdesk.journeys import JOURNEYS, checklist
-from helpdesk.local_events import DEFAULT_LOG, Events, export_chat, search
+from helpdesk.local_events import Events, SessionEvents, export_chat, search
 from helpdesk.student_ui import actions, analytics, plan, reasoning
 
 st.set_page_config(
@@ -73,7 +73,17 @@ if "pending" not in st.session_state:
     st.session_state.pending = None
 
 
-events = Events(os.getenv("OVIT_EVENT_FILE") or DEFAULT_LOG)
+event_file = os.getenv("OVIT_EVENT_FILE")
+if event_file:
+    events = Events(event_file)
+    activity_label = "Local activity"
+    activity_notice = "Unsupported questions are logged locally."
+else:
+    if "session_events" not in st.session_state:
+        st.session_state.session_events = SessionEvents()
+    events = st.session_state.session_events
+    activity_label = "Session activity"
+    activity_notice = "Activity counts are private to this session."
 assistant = Assistant(retriever)
 assistant.restore(st.session_state.messages)
 
@@ -271,7 +281,8 @@ with st.sidebar:
     with st.expander("About OVIT"):
         st.caption(DISCLAIMER)
         st.caption(
-            "Unanswered questions are saved on this computer for gap analysis. Votes contain only a helpful or unhelpful rating. Clearing a chat does not delete the analytics log."
+            "Feedback and missing topics are counted only in this session."
+            if not event_file else "Unanswered questions are saved on this computer for gap analysis. Votes contain only a helpful or unhelpful rating. Clearing a chat does not delete the analytics log."
         )
         st.caption(
             f"{len(kb)} entries · {settings['config_name']} · Threshold {settings['threshold']:.2f} · Spelling repair {'on' if settings['spell_correct'] else 'off'}"
@@ -333,7 +344,7 @@ if chat.open:
                                 else:
                                     render_assistant(part, index, pos)
             st.caption(
-                "Fictional OVIT · Similarity is a ranking score, not a probability. Unsupported questions are logged locally. Avoid personal details."
+                f"Fictional OVIT · Similarity is a ranking score, not a probability. {activity_notice} Avoid personal details."
             )
             st.bottom.chat_input("Ask another question…", key="composer", on_submit=submit)
         if not state.messages or state.topic != "All":
@@ -366,7 +377,7 @@ if chat.open:
                         args=(q,),
                     )
             st.caption(
-                "OVIT is fictional. Unsupported questions are logged locally. Avoid personal details."
+                f"OVIT is fictional. {activity_notice} Avoid personal details."
             )
 
 if library.open:
@@ -421,12 +432,12 @@ if evaluation.open:
     with evaluation:
         section = st.segmented_control(
             "Results",
-            ["Original benchmark", "Local activity"],
+            ["Original benchmark", activity_label],
             default="Original benchmark",
             required=True,
         )
-        if section == "Local activity":
-            analytics(events)
+        if section == activity_label:
+            analytics(events, activity_label)
             st.stop()
         if not METRICS_PATH.exists():
             st.info("No saved evaluation results are available.")

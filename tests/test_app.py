@@ -42,3 +42,18 @@ def test_clear_chat_button():
     clear = next(b for b in at.button if b.label == "Clear chat")
     clear.click().run()
     assert len(at.chat_message) == 0
+
+
+def test_hosted_activity_is_session_scoped(monkeypatch):
+    monkeypatch.delenv("OVIT_EVENT_FILE", raising=False)
+    first = _app().run()
+    first.chat_input[0].set_value("What is the weather on Jupiter?").run()
+    assert not first.exception
+    events = first.session_state["session_events"]
+    assert sum(events.counts()[0].values()) == 1
+    events.vote(True)
+    first.run()
+    assert first.session_state["session_events"].counts()[1][True] == 1
+    second = _app().run()
+    assert not second.exception
+    assert second.session_state["session_events"].counts() == ({}, {})
