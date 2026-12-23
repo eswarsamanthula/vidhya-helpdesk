@@ -3,7 +3,9 @@
 [![Tests](https://github.com/eswarsamanthula/vidhya-helpdesk/actions/workflows/tests.yml/badge.svg)](https://github.com/eswarsamanthula/vidhya-helpdesk/actions/workflows/tests.yml)
 ![Python 3.13 and Streamlit 1.68](docs/images/versions.svg)
 
-A local student helpdesk built for the VIDHYA internship. Ask a question in everyday English, inspect the handbook entry behind the answer, or turn a student goal into a checklist.
+**[Try the live demo on Streamlit](https://vidhya-ovit.streamlit.app/)** · No sign-in required. Please use fictional examples and avoid personal details.
+
+A student helpdesk built for the VIDHYA internship. Ask a question in everyday English, inspect the handbook entry behind the answer, or turn a student goal into a checklist.
 
 **OVIT is fictional.** All policies and contact details in the dataset are illustrative.
 
@@ -17,7 +19,7 @@ The [knowledge base](data/knowledge_base.csv) contains 60 entries, ten each for 
 
 ## Run locally
 
-Use Git and Python 3.13. The repository is private, so cloning requires access. From a terminal, run
+Use Git and Python 3.13. From a terminal, run
 
 ~~~sh
 git clone https://github.com/eswarsamanthula/vidhya-helpdesk.git
@@ -85,7 +87,7 @@ flowchart LR
     T[Conversation and UI tests] --> P[Separate pytest checks]
 ~~~
 
-The local Windows run passed **94 tests**. A separate replay of the frozen holdout reproduced the following results for the retrieval engine. These figures do not measure the full conversation router or checklist experience.
+The local Windows run passed **95 tests**. A separate replay of the frozen holdout reproduced the following results for the retrieval engine. These figures do not measure the full conversation router or checklist experience.
 
 | Measure | Count | Rate |
 | --- | ---: | ---: |
